@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About - Teczo</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="spinner"></div>
+  <h2>TECZO</h2>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar about-nav show"> <!-- ✅ added show -->
+  <div class="logo">
+  <span>T</span>
+  <span>E</span>
+  <span>C</span>
+  <span>Z</span>
+  <span>O</span>
+  <span class="dot">.</span>
+</div>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="services.html">What We Do</a></li>
+    <li><a href="works.html">What We Thinks</a></li>
+    <li><a href="leadership.html">Leadership</a></li>
+  </ul>
+
+  <button class="contact-btn">Contact Us</button>
+</nav>
+
+<!-- BACKGROUND -->
+<canvas id="bg"></canvas>
+
+<!-- HERO -->
+<section class="about-hero">
+  <h1>From Vision to Reality</h1>
+  <p>
+    Founded with a passion for technology and excellence, Teczo delivers
+    high-performance software solutions across the globe.
+  </p>
+</section>
+
+<!-- CARDS -->
+<section class="cards">
+  <div class="card">
+    <h3>Our Mission</h3>
+    <p>Deliver innovative and scalable solutions.</p>
+  </div>
+
+  <div class="card">
+    <h3>Our Vision</h3>
+    <p>Empower businesses with modern technology.</p>
+  </div>
+</section>
+
+<!-- WHAT DRIVES US -->
+<section class="drive">
+  <h2>What Drives Us</h2>
+
+  <div class="grid">
+    <div class="box">Agile Development</div>
+    <div class="box">Enterprise Security</div>
+    <div class="box">Cloud Solutions</div>
+    <div class="box">Cutting Edge Tech</div>
+  </div>
+</section>
+
+<!-- TEXT SECTION -->
+<section class="vision">
+  <h2>From Vision to Reality</h2>
+  <p>
+    We transform ideas into scalable digital products with modern technology.
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div>
+      <h2>TECZO.</h2>
+      <p>Configuring the Digital Future. We engineer intelligent solutions.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <p>About Us</p>
+      <p>Services</p>
+      <p>Our Works</p>
+      <p>Leadership</p>
+    </div>
+
+    <div>
+      <h3>Services</h3>
+      <p>Web Development</p>
+      <p>Mobile Apps</p>
+      <p>Custom Software</p>
+      <p>IT Consulting</p>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>info@teczosoftwares.com</p>
+      <p>+91 XXX XXX XXXX</p>
+      <p>India</p>
+    </div>
+
+  </div>
+
+  <p class="copy">© 2026 Teczo Softwares. All rights reserved.</p>
+</footer>
+
+<!-- SCRIPTS -->
+
+<script type="module" src="about-bg.js"></script>
+
+<!-- LOADER -->
+<script>
+  window.addEventListener("load", () => {
+    document.getElementById("loader").style.display = "none";
+  });
+</script>
+
+<!-- NAVBAR SCROLL EFFECT -->
+<script>
+  const nav = document.querySelector(".navbar");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+      nav.style.background = "rgba(2, 6, 23, 0.95)";
+    } else {
+      nav.style.background = "linear-gradient(to right, #1e293b, #0f172a)";
+    }
+  });
+</script>
+
+</body>
+</html>

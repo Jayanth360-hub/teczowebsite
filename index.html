@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Teczo Website</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- SPLASH SCRIPT -->
+<script>
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      const splash = document.getElementById("splash");
+      const nav = document.querySelector(".navbar");
+
+      splash.style.opacity = "0";
+      splash.style.transition = "0.5s";
+
+      setTimeout(() => {
+        splash.style.display = "none";
+
+        // ✅ show navbar
+        nav.classList.add("show");
+
+        // ✅ add body padding AFTER splash
+        document.body.classList.add("loaded");
+
+      }, 500);
+
+    }, 2500);
+  });
+</script>
+</head>
+
+<body>
+
+  <!-- PAGE TRANSITION LOADER -->
+<div id="pageLoader" class="page-loader">
+  
+  <div class="shadow">
+    <div id="svg-container">
+      <!-- 🔥 PASTE YOUR SVG CODE HERE -->
+    </div>
+  </div>
+
+</div>
+
+<!-- SPLASH -->
+<div id="splash">
+  <canvas id="earthCanvas"></canvas>
+
+  
+</div>  
+
+<!-- NAVBAR -->
+<nav class="navbar">
+ <div class="logo">
+  <span>T</span>
+  <span>E</span>
+  <span>C</span>
+  <span>Z</span>
+  <span>O</span>
+  <span class="dot">.</span>
+</div>
+  <ul>
+    <li>Home</li>
+    <a href="about.html">About</a>
+    <a href="services.html">What We Do</a>
+    <a href="works.html">What We Thinks</a>
+    <a href="leadership.html">Leadership</a>
+  </ul>
+
+  <button class="contact-btn">Contact Us</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+
+    <p class="tag">CONFIGURING THE DIGITAL FUTURE</p>
+
+    <h1>
+      We Engineer <span>Intelligent</span><br>
+      <span class="blue">Solutions</span>
+    </h1>
+
+    <p class="desc">
+      Teczo transforms complex challenges into elegant, high-performance software.
+      We are the architects of your digital transformation.
+    </p>
+
+    <div class="buttons">
+      <button class="primary">Start a Project →</button>
+      <button class="secondary">View Solutions →</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stats-container">
+
+    <div class="stat-box">
+      <h2 class="counter" data-target="100">0</h2>
+      <p>Projects Completed</p>
+    </div>
+
+    <div class="stat-box">
+      <h2 class="counter" data-target="99">0</h2>
+      <p>Success Rate</p>
+    </div>
+
+    <div class="stat-box">
+      <h2 class="counter" data-target="5">0</h2>
+      <p>Countries Served</p>
+    </div>
+
+    <div class="stat-box">
+      <h2 class="counter" data-target="50">0</h2>
+      <p>Technologies</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <h4 class="tag">SERVICES</h4>
+  <h2>Our Digital Capabilities</h2>
+  <p class="subtext">Structured for your growth and engineered for performance.</p>
+
+  <div class="service-grid">
+
+    <div class="service-card">
+      <div class="card-inner">
+        <img src="https://cdn-icons-png.flaticon.com/512/1006/1006363.png">
+        <h3>Web Development</h3>
+        <p>Modern responsive websites.</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="card-inner">
+        <img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png">
+        <h3>Mobile Apps</h3>
+        <p>Android & iOS apps.</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="card-inner">
+        <img src="https://cdn-icons-png.flaticon.com/512/906/906175.png">
+        <h3>Custom Software</h3>
+        <p>Scalable solutions.</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="card-inner">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+        <h3>IT Consulting</h3>
+        <p>Expert guidance.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="testimonials">
+  <h4 class="tag">TESTIMONIALS</h4>
+  <h2>Trusted by the Best</h2>
+
+  <div class="testimonial-grid">
+
+    <!-- CARD 1 -->
+    <div class="testimonial">
+      <div class="testimonial-inner">
+
+        <!-- FRONT -->
+        <div class="testimonial-front">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg">
+          <h4>Pramith</h4>
+          <span>Client</span>
+        </div>
+
+        <!-- BACK -->
+        <div class="testimonial-back">
+          <p>"Teczo delivered our project perfectly."</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="testimonial">
+      <div class="testimonial-inner">
+
+        <div class="testimonial-front">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg">
+          <h4>Divya</h4>
+          <span>Client</span>
+        </div>
+
+        <div class="testimonial-back">
+          <p>"Exceptional development."</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="testimonial">
+      <div class="testimonial-inner">
+
+        <div class="testimonial-front">
+          <img src="https://randomuser.me/api/portraits/men/65.jpg">
+          <h4>Abhiram TS</h4>
+          <span>Intern</span>
+        </div>
+
+        <div class="testimonial-back">
+          <p>"Amazing internship experience."</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <h4 class="tag">WHY TECZO</h4>
+  <h2>Why Choose TECZO Softwares?</h2>
+
+  <div class="why-grid">
+    <div>Client-focused</div>
+    <div>Affordable</div>
+    <div>Skilled team</div>
+    <div>On-time delivery</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Let's Build <span>The Future</span></h2>
+  <button class="primary">Start Your Project →</button>
+</section>
+
+<!-- BACKGROUND -->
+<canvas id="bg"></canvas>
+
+<!-- SCRIPTS (BEST PRACTICE: AT END) -->
+<script type="module" src="main.js"></script>
+<script type="module" src="earth.js"></script>
+
+<!-- SCROLL NAV EFFECT -->
+<script>
+  window.addEventListener("scroll", () => {
+    const nav = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+      nav.style.background = "rgba(2, 6, 23, 0.9)";
+    } else {
+      nav.style.background = "rgba(255, 255, 255, 0.05)";
+    }
+  });
+</script>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div>
+      <h2>TECZO.</h2>
+      <p>Configuring the Digital Future. We engineer intelligent solutions.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <p>About Us</p>
+      <p>Services</p>
+      <p>Our Works</p>
+      <p>Leadership</p>
+    </div>
+
+    <div>
+      <h3>Services</h3>
+      <p>Web Development</p>
+      <p>Mobile Apps</p>
+      <p>Custom Software</p>
+      <p>IT Consulting</p>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>info@teczosoftwares.com</p>
+      <p>+91 XXX XXX XXXX</p>
+      <p>India</p>
+    </div>
+
+  </div>
+
+  <p class="copy">© 2026 Teczo Softwares. All rights reserved.</p>
+</footer>
+
+<script>
+const counters = document.querySelectorAll(".counter");
+
+counters.forEach(counter => {
+  const updateCount = () => {
+    const target = +counter.getAttribute("data-target");
+    const count = +counter.innerText;
+
+    const increment = target / 100;
+
+    if (count < target) {
+      counter.innerText = Math.ceil(count + increment);
+      setTimeout(updateCount, 20);
+    } else {
+      counter.innerText = target + "+";
+    }
+  };
+
+  updateCount();
+});
+</script>
+</body>
+</html>
